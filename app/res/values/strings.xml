@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snip</string>
+    <string name="description">Moto\'s three-finger screenshot gesture (Moto Actions) opens a snipping tool instead: the screen freezes, you drag out the part you want, then save, copy or share just that.</string>
+    <string name="hint">Drag to snip</string>
+    <string name="cancel">✕</string>
+    <string name="full">Full</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="edit">Edit</string>
+    <string name="save">Save</string>
+    <string name="saved">Snip saved to Screenshots</string>
+    <string name="save_failed">Couldn\'t save the snip: %1$s</string>
+    <string name="need_root">Snip needs root: allow it in KernelSU</string>
+    <string name="pref_enabled">Snip with the three-finger screenshot</string>
+    <string name="pref_enabled_sum">On: the gesture opens the snipping tool. Off: Moto\'s normal full screenshot. The lock screen always gets the normal screenshot.</string>
+    <string name="pref_copy">Copy saved snips to the clipboard</string>
+    <string name="pref_copy_sum">Save also puts the snip on the clipboard, ready to paste.</string>
+    <string name="help">Drag a rectangle; drag its corners or edges to adjust, or inside it to move it. Double-tap inside to save. Full selects the whole screen. Snips are saved as PNG in Pictures/Screenshots. Copy and Share don\'t save a file to the gallery.\n\nNeeds LSPosed with Snip enabled for Moto Actions, and root (KernelSU) for the screen capture.</string>
+</resources>

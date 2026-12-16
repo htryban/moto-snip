@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.trydent.snip"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36" />
+    <application android:name=".SnipApp" android:label="@string/app_name" android:description="@string/description"
+        android:icon="@drawable/ic_launcher" android:hasCode="true" android:allowBackup="false">
+        <activity android:name=".SnipActivity" android:exported="true" android:theme="@style/Snip"
+            android:excludeFromRecents="true" android:noHistory="true" android:taskAffinity="com.trydent.snip.capture"
+            android:launchMode="singleTask" android:screenOrientation="locked" android:resizeableActivity="true"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|density|keyboard|keyboardHidden|navigation|uiMode|fontScale" />
+        <activity android:name=".SettingsActivity" android:exported="true" android:theme="@style/Settings"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+            </intent-filter>
+        </activity>
+        <provider android:name=".SnipProvider" android:authorities="com.trydent.snip.files"
+            android:exported="false" android:grantUriPermissions="true" />
+    </application>
+</manifest>
