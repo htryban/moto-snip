@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Snip icon">
+
 # Snip
 
 An LSPosed module that turns Motorola's three-finger screenshot gesture into a snipping tool, like

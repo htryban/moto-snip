@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.trydent.snip"
-    android:versionCode="2"
-    android:versionName="1.1">
+    android:versionCode="3"
+    android:versionName="1.2">
     <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36" />
     <application android:name=".SnipApp" android:label="@string/app_name" android:description="@string/description"
-        android:icon="@drawable/ic_launcher" android:hasCode="true" android:allowBackup="false">
+        android:icon="@mipmap/ic_launcher" android:hasCode="true" android:allowBackup="false">
         <activity android:name=".SnipActivity" android:exported="true" android:theme="@style/Snip"
             android:excludeFromRecents="true" android:noHistory="true" android:taskAffinity="com.trydent.snip.capture"
             android:launchMode="singleTask" android:screenOrientation="locked" android:resizeableActivity="true"
